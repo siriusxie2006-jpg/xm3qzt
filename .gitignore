@@ -1,25 +1,42 @@
-# Maven
+HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.jar
-
-# IDE
-.idea/
-*.iml
-.vscode/
-.project
-.classpath
-.settings/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+.local/
+.pnpm-store/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+src/main/resources/application-local.properties
 *.log
-logs/
+*.mv.db
+*.trace.db
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
 
-# Temp
-*.tmp
-*.bak
-*.swp
-*~
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
